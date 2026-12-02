@@ -200,7 +200,7 @@ class WorkerFindSerializer(serializers.ModelSerializer):
     review=serializers.SerializerMethodField()
     class Meta:
         model=ProviderProfile
-        fields=["first_name","profile_image","experiance","service_category","work_area","phone","review"]
+        fields=["first_name","profile_image","experiance","service_category","work_area","phone","service_id","review"]
 
     def get_review(self,obj):
         reviews=Review.objects.filter(worker=obj)
